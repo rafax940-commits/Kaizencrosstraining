@@ -1,0 +1,10 @@
+{
+  "description": "A responsive, premium website showcasing a martial arts academy's classes, location, and contact info to attract and convert new students locally.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
